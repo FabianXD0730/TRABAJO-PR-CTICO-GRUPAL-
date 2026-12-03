@@ -1,0 +1,13 @@
+# Binarios compilados
+01_procesos_hijos/ejercicio1
+02_tuberias_promedio/ejercicio2
+03_primos_mutex/ejercicio3
+04_estacionamiento_semaforo/ejercicio4
+05_fork_exec/ejercicio5
+06_pi_leibniz/ejercicio6
+07_procesos_hilos_fecha_busqueda/ejercicio7
+08_buffer_circular/ejercicio8
+09_slotmap_ansi/ejercicio9
+
+# Archivos temporales generados
+*.txt
