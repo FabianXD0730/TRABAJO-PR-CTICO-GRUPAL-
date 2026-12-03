@@ -17,3 +17,7 @@
 - **Ejercicio 11**: Creación de grupos (`dev`, `design`, `IA`) y usuarios asociados en Linux.
 - `12_estructura_permisos/ejercicio12.sh`: Generación automatizada de estructura de directorios, archivos, propietarios, grupos y ACL (`setfacl`).
 - `13_detectar_so_ttl/ejercicio13.sh`: Detección de sistema operativo remoto mediante análisis del valor TTL en `ping`.
+* `14_cripto_monitor/ejercicio14.sh` : Monitor en tiempo real de cotización de criptomonedas con actualización periódica en consola.
+* `15_monitoreo_ram/ejercicio15.sh` : Supervisión de memoria RAM disponible y registro automático en `alerta_ram.log`.
+* `16_virtualizar_windows/ejecutar_win10.sh` : Virtualización de Windows 10 mediante QEMU y acceso gráfico web con noVNC.
+* `17_virtualizar_android/ejecutar_android.sh` : Virtualización de Android-x86 mediante QEMU y acceso gráfico web con noVNC.
